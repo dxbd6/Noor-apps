@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gold crescent (light of Noor) -->
+    <path
+        android:fillColor="#C8A252"
+        android:pathData="M54,16 A38,38 0 1,0 54,92 A30,30 0 1,1 54,16 Z" />
+    <!-- Small four-point star -->
+    <path
+        android:fillColor="#C8A252"
+        android:pathData="M80,28 L83,37 L92,40 L83,43 L80,52 L77,43 L68,40 L77,37 Z" />
+    <!-- Light ray under the crescent -->
+    <path
+        android:fillColor="#E8D9B0"
+        android:pathData="M40,94 h28 v3 h-28z" />
+</vector>
