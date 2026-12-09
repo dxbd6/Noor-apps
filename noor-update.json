@@ -1,0 +1,9 @@
+{
+  "versionCode": 23,
+  "versionName": "1.2.2",
+  "apkUrl": "https://github.com/dxbd6/Noor-apps/releases/download/v1.1.5/NoorApps-debug-1.2.2.apk",
+  "sizeBytes": 21650539,
+  "sha256": "7d8d6991858c871e728368880941642cea399eaa846dd927ae73f345d9e21c42",
+  "changelogBn": "আপডেটের ঠিকানা এখন Noor-apps — অ্যাপের ভেতরেই আপডেট আসবে। বইয়ের পরিচিতি প্রতিটি কার্ডে ছোট-বড় করা যাবে, আর বইয়ের তালিকা প্রথমে বাংলা বই দেখাবে।",
+  "changelogEn": "Update address moved to Noor-apps — updates now arrive inside the app. Each book's introduction can be expanded or collapsed, and the book list now shows Bengali books first."
+}
